@@ -3,6 +3,8 @@ title: "Salmonella AMR data quality"
 question: "Which fields are complete enough to support an analysis?"
 category: "Research data"
 summary: "A field-by-field audit of public Salmonella records shows which comparisons the available metadata can support."
+contribution: >-
+  My antimicrobial resistance research project focused on preparing existing NCBI surveillance records for analysis. I worked with AI assistance on source discovery, preprocessing, analysis, figures and writing. The frozen snapshot, audit tables and executed notebook make it possible to inspect the work.
 image: "/images/work/salmonella.webp"
 imageAlt: "Horizontal bars show host missing from about 94 percent of records and source type missing from about 58 percent. Other fields have smaller gaps."
 imageCaption: "Missing values before imputation. Host has the largest gap, followed by source type."
@@ -11,10 +13,6 @@ mobileCaption: "Host is missing from 93.7% of these samples, source type from 58
 sourceUrl: "https://github.com/Shadman-Al-Muksit/salmonella-genomic-amr-preprocessing"
 sourceLabel: "View the study on GitHub"
 ---
-
-## My contribution
-
-My antimicrobial resistance research project focused on preparing existing NCBI surveillance records for analysis. I worked with AI assistance on source discovery, preprocessing, analysis, figures and writing. The frozen snapshot, audit tables and executed notebook make it possible to inspect the work.
 
 ## Reading the evidence
 

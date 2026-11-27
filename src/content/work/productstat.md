@@ -3,6 +3,8 @@ title: "ProductStat Commerce"
 question: "What happens to a sale after an item is returned?"
 category: "Commerce analytics"
 summary: "An order can be delivered, returned and refunded on three different dates. I used a demo store to trace those events through one sales report."
+contribution: >-
+  ProductStat is my portfolio project for exploring how a Bangladesh retailer could track products after checkout. I used a synthetic store with 25,000 historical orders to follow a sale from its order line through delivery, inspection and refund. Each reporting measure can be traced to the records that contribute to it.
 image: "/images/work/productstat.webp"
 imageAlt: "ProductStat report showing the synthetic store’s net delivered merchandise value after accepted returns."
 mobileImage: "/images/work/productstat-detail.webp"
@@ -11,10 +13,6 @@ imageCaption: "The merchandise chart tracks deliveries over time. The panel on t
 sourceUrl: "https://github.com/Shadman-Al-Muksit/productstat-commerce"
 sourceLabel: "View ProductStat on GitHub"
 ---
-
-## My contribution
-
-ProductStat is my portfolio project for exploring how a Bangladesh retailer could track products after checkout. I used a synthetic store with 25,000 historical orders to follow a sale from its order line through delivery, inspection and refund. Each reporting measure can be traced to the records that contribute to it.
 
 ## Reading the evidence
 

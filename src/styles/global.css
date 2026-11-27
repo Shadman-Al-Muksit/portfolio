@@ -619,6 +619,12 @@ em {
 .case-body .source-link {
   margin-top: 26px;
 }
+.case-body.contribution {
+  margin-block: 0 clamp(28px, 4vw, 46px);
+}
+.contribution h2 {
+  margin-top: 0;
+}
 .visually-hidden,
 .event-options input {
   position: absolute;

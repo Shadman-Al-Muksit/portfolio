@@ -3,6 +3,8 @@ title: "EpiScope"
 question: "How can someone move from a national overview to one district?"
 category: "Data engineering"
 summary: "A Bangladesh public-health teaching dashboard pairs a district map with weekly trends. Its release rules shape what a reader can infer from either view."
+contribution: >-
+  For a group assignment in big data analytics, I used Codex to turn the brief into a working prototype and kept the implementation and validation records in my project repository. Codex helped generate and review the data pipeline, analytical methods, dashboard and tests. The repository documents that assistance and the work prepared for the team.
 image: "/images/work/episcope.webp"
 imageAlt: "EpiScope map of Bangladesh showing variation in synthetic disease encounters across districts."
 mobileImage: "/images/work/episcope-detail.webp"
@@ -11,10 +13,6 @@ imageCaption: "The map locates a pattern across districts. The linked chart show
 sourceUrl: "https://github.com/Shadman-Al-Muksit/episcope-bda"
 sourceLabel: "View EpiScope on GitHub"
 ---
-
-## My contribution
-
-For a group assignment in big data analytics, I used Codex to turn the brief into a working prototype and kept the implementation and validation records in my project repository. Codex helped generate and review the data pipeline, analytical methods, dashboard and tests. The repository documents that assistance and the work prepared for the team.
 
 ## Reading the evidence
 

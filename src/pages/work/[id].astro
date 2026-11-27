@@ -24,6 +24,10 @@ const { data, id } = study;
       <h1>{data.question}</h1>
       <p class="case-deck">{data.summary}</p>
     </header>
+    <section class="case-body contribution" aria-labelledby="contribution-heading">
+      <h2 id="contribution-heading">My contribution</h2>
+      <p>{data.contribution}</p>
+    </section>
     <figure class="case-figure wrap">
       <div class={`case-image art-${id}`}>
         <a href={data.image} aria-label={`Open full-size evidence for ${data.title}`}>

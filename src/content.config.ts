@@ -8,6 +8,7 @@ const work = defineCollection({
     question: z.string(),
     category: z.string(),
     summary: z.string(),
+    contribution: z.string(),
     image: z.string(),
     imageAlt: z.string(),
     imageCaption: z.string(),
