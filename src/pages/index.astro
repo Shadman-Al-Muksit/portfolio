@@ -63,10 +63,12 @@ const services = [
         <div class="print-ring ring-two" aria-hidden="true"></div>
         <div class="photo-print">
           <img
-            src="/profile/portrait.png"
-            alt="Shadman Al Muksit wearing glasses and a black suit."
-            width="717"
-            height="956"
+            src="/profile/shadman-portrait.webp"
+            srcset="/profile/shadman-portrait-640.webp 640w, /profile/shadman-portrait.webp 1122w"
+            sizes="(max-width: 640px) min(48vw, 238px), (max-width: 800px) 27vw, min(25vw, 290px)"
+            alt="Shadman Al Muksit wearing glasses, a black turtleneck, and a dark blazer."
+            width="1122"
+            height="1402"
             fetchpriority="high"
             decoding="async"
           />
