@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfolio wireframe prototype</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body { margin: 0; background: #d9dbd7; color: #232420; font: 16px/1.4 system-ui, sans-serif; display: grid; grid-template-rows: auto 1fr; }
+    header { background: #fafaf8; border-bottom: 1px solid #bebfb9; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 8px 18px; gap: 8px; }
+    strong { font-size: .9rem; }
+    nav { display: flex; gap: 6px; }
+    button { font: inherit; background: transparent; color: inherit; border: 1px solid #a6a79e; border-radius: 4px; padding: 5px 10px; cursor: pointer; }
+    button[aria-pressed="true"] { color: #fff; background: #31332e; }
+    main { display: flex; min-height: 0; justify-content: center; padding: 8px; }
+    iframe { border: 1px solid #a6a79e; background: white; }
+    :focus-visible { outline: 3px solid #1b6284; outline-offset: 2px; }
+    @media (max-width: 460px) { main { padding: 0; } iframe { border: 0; } }
+  </style>
+</head>
+<body>
+  <header><strong>Portfolio wireframes</strong><nav aria-label="Prototype size"><button type="button" data-size="mobile" aria-pressed="true">390 px</button><button type="button" data-size="desktop" aria-pressed="false">1440 px</button></nav></header>
+  <main><iframe title="Interactive portfolio wireframe" width="390" height="100%" src="home-mobile.svg"></iframe></main>
+  <script>
+    const viewport = document.querySelector('iframe');
+    for (const button of document.querySelectorAll('button')) {
+      button.addEventListener('click', () => {
+        const device = button.dataset.size;
+        viewport.width = device === 'mobile' ? 390 : 1440;
+        viewport.src = 'home-' + device + '.svg';
+        for (const other of document.querySelectorAll('button')) other.setAttribute('aria-pressed', String(other === button));
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+---
+import Icon from './Icon.astro';
+const links = [
+  { name: 'Work', href: '/#work' },
+  { name: 'Services', href: '/#services' },
+  { name: 'About', href: '/#about' },
+  { name: 'Contact', href: '/#contact' },
+];
+---
+
+<header class="site-header">
+  <div class="wrap masthead">
+    <a class="brand" href="/" aria-label="Shadman Al Muksit, homepage">
+      <span class="monogram" aria-hidden="true">
+        sm.
+      </span>
+      <span>Shadman Al Muksit</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      {links.map((link) => (
+        <a href={link.href}>{link.name}</a>
+      ))}
+    </nav>
+    <details class="mobile-nav">
+      <summary>
+        <Icon name="menu" />
+        <span>Menu</span>
+      </summary>
+      <nav aria-label="Mobile navigation">
+        {links.map((link) => (
+          <a href={link.href}>{link.name}</a>
+        ))}
+      </nav>
+    </details>
+  </div>
+</header>
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>('.mobile-nav');
+  menu?.querySelectorAll('a').forEach((link) =>
+    link.addEventListener('click', () => {
+      menu.open = false;
+    }),
+  );
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menu?.open) {
+      menu.open = false;
+      menu.querySelector('summary')?.focus();
+    }
+  });
+</script>

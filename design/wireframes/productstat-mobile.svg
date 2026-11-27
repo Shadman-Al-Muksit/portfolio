@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="document" aria-labelledby="title" width="390" height="1316" viewBox="0 0 390 1316"><title id="title">ProductStat Commerce · mobile wireframe</title><style>a:focus{outline:3px solid #545454;outline-offset:3px}</style><rect x="0" y="0" width="390" height="1316" rx="0" fill="#fafaf8" stroke="none"/>
+<g id="navigation"><a href="home-mobile.svg" tabindex="0"><text x="24" y="28" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#30302f">Shadman Al Muksit</text></a><a href="#contact" tabindex="0"><text x="310" y="28" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#30302f">Contact</text></a><rect x="24" y="47" width="342" height="1" rx="0" fill="#a6a7a2" stroke="none"/></g>
+<a href="home-mobile.svg#work" tabindex="0"><text x="24" y="108" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#30302f">All work</text></a>
+<text x="24" y="157" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#30302f">ProductStat Commerce</text>
+<text x="24" y="205" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#30302f">What happens to a</text><text x="24" y="245" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#30302f">sale after an item</text><text x="24" y="285" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#30302f">is returned?</text>
+<text x="24" y="327" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">A reporting case study using synthetic</text><text x="24" y="351" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">orders and transactions.</text>
+<g aria-label="Analytics dashboard crop"><rect x="24" y="389" width="342" height="185" rx="4" fill="#e5e5e2" stroke="#adaeaa"/><path d="M24,389l342,185M366,389l-342,185" stroke="#c6c7c2"/><rect x="89" y="466.5" width="212" height="26" rx="0" fill="#e5e5e2" stroke="none"/><text x="111" y="484.5" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#30302f">Analytics dashboard crop</text></g>
+<text x="24" y="602" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#30302f">Synthetic order data · ProductStat Commerce</text>
+<rect x="24" y="650" width="342" height="1" rx="0" fill="#a6a7a2" stroke="none"/>
+<text x="24" y="694" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#30302f">My contribution</text><text x="24" y="725" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">I followed a return from delivery through</text><text x="24" y="749" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">inspection and its later refund.</text>
+<rect x="24" y="796" width="342" height="1" rx="0" fill="#a6a7a2" stroke="none"/>
+<text x="24" y="840" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#30302f">Reading the evidence</text><text x="24" y="871" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">One unit was worth BDT 90. Its return</text><text x="24" y="895" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">was accepted on 10 February. The cash</text><text x="24" y="919" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">refund was confirmed on 11 February.</text>
+<rect x="24" y="966" width="342" height="1" rx="0" fill="#a6a7a2" stroke="none"/>
+<text x="24" y="1010" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#30302f">What the example shows</text><text x="24" y="1041" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">Return and refund dates answer different</text><text x="24" y="1065" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">questions. These are synthetic transactions.</text>
+<g id="contact"><rect x="24" y="1112" width="342" height="1" rx="0" fill="#a6a7a2" stroke="none"/>
+<text x="24" y="1164" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#30302f">Discuss a project</text><text x="24" y="1201" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">shadmanalmuksit@gmail.com</text>
+<a href="mailto:shadmanalmuksit@gmail.com?subject=Project%20inquiry&amp;body=Hi%20Shadman%2C%0A%0AProblem%3A%0A%0ACurrent%20process%3A%0A%0ADesired%20result%3A%0A%0AThanks%2C" tabindex="0" target="_top"><rect x="24" y="1223" width="156" height="44" rx="4" fill="#333532" stroke="#41433f"/><text x="39" y="1250" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Discuss a project</text></a>
+</g>
+<script><![CDATA[
+  function scrollToSection(id) {
+    const target = document.getElementById(id);
+    if (target) window.scrollTo(0, window.scrollY + target.getBoundingClientRect().top);
+  }
+  document.addEventListener('click', function (event) {
+    const anchor = event.target.closest('a');
+    const href = anchor && anchor.getAttribute('href');
+    if (href && href.startsWith('#')) {
+      event.preventDefault();
+      window.location.hash = href;
+      requestAnimationFrame(function () { scrollToSection(href.slice(1)); });
+    }
+  });
+  window.addEventListener('load', function () {
+    if (window.location.hash) requestAnimationFrame(function () { scrollToSection(window.location.hash.slice(1)); });
+  });
+]]></script>
+</svg>

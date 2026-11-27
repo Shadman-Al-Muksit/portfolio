@@ -1,0 +1,59 @@
+---
+import Icon from './Icon.astro';
+import { email } from '../data/profile';
+import { inquiryLink } from '../lib/contact';
+const { project } = Astro.props;
+---
+
+<section id="contact" class="contact-band" aria-labelledby="contact-heading">
+  <div class="wrap contact-layout">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-heading">
+        What are you
+        <br />
+        <em>working on?</em>
+      </h2>
+    </div>
+    <div class="contact-actions">
+      <p>
+        Tell me what takes up your time, what you’re working with, and what a useful result would
+        look like.
+      </p>
+      <a class="button light-button" href={inquiryLink(project)}>
+        <Icon name="mail" /> Discuss a project
+      </a>
+      <div class="address-row">
+        <a href={inquiryLink(project)}>{email}</a>
+        <button hidden type="button" data-copy-email={email} aria-label="Copy email">
+          <Icon name="copy" size={15} />
+          <span>Copy email</span>
+        </button>
+      </div>
+      <span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copy-email]').forEach((button) => {
+    const email = button.dataset.copyEmail!;
+    const status = button.closest('.contact-actions')?.querySelector('.copy-status');
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(email);
+        if (status) status.textContent = 'Email address copied.';
+      } catch {
+        const link = button.previousElementSibling;
+        const selection = window.getSelection();
+        if (link && selection) {
+          const range = document.createRange();
+          range.selectNodeContents(link);
+          selection.removeAllRanges();
+          selection.addRange(range);
+        }
+        if (status) status.textContent = 'Select and copy the email address above.';
+      }
+    });
+  });
+</script>

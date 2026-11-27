@@ -1,0 +1,31 @@
+---
+const paths = {
+  mail: 'M3 5h18v14H3z M3 6l9 7 9-7',
+  pin: 'M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1114 0z M14 10a2 2 0 11-4 0 2 2 0 014 0z',
+  table: 'M3 4.5h18v15H3z M3 10h18 M9 10v9.5 M15 10v9.5 M3 15h18',
+  chart: 'M3.5 3.5v17h17 M7.5 16v-4 M12.5 16V8 M17.5 16V5',
+  flow: 'M3 3h6v6H3z M15 15h6v6h-6z M6 9v6a3 3 0 003 3h6 M9 6h5a4 4 0 014 4v1',
+  download: 'M12 3v12 M7 10l5 5 5-5 M4 16v5h16v-5',
+  copy: 'M8 8h12v13H8z M16 8V3H3v13h5',
+  menu: 'M3 7h18 M3 12h18 M3 17h18',
+} as const;
+interface Props {
+  name: keyof typeof paths;
+  size?: number;
+}
+const { name, size = 20 } = Astro.props;
+---
+
+<svg
+  width={size}
+  height={size}
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"
+>
+  <path d={paths[name]} />
+</svg>

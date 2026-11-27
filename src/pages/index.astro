@@ -1,0 +1,160 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Contact from '../components/Contact.astro';
+import Icon from '../components/Icon.astro';
+import ReturnExample from '../components/ReturnExample.astro';
+import { inquiryLink } from '../lib/contact';
+const order = ['productstat', 'episcope', 'salmonella'];
+const studies = (await getCollection('work')).sort((a, b) => {
+  const rank = (id: string) => (order.includes(id) ? order.indexOf(id) : order.length);
+  return rank(a.id) - rank(b.id) || a.data.title.localeCompare(b.data.title);
+});
+const services = [
+  {
+    icon: 'table',
+    title: 'Data analysis',
+    body: 'A cleaned dataset, a record of what changed, and a plain-English explanation of what the numbers tell you.',
+  },
+  {
+    icon: 'chart',
+    title: 'Dashboards & reporting',
+    body: 'A dashboard or recurring report that answers the questions your team asks every week.',
+  },
+  {
+    icon: 'flow',
+    title: 'AI workflow automation',
+    body: 'Scope a workflow that sorts incoming inquiries, drafts replies, and lets a person review them before sending.',
+  },
+] as const;
+---
+
+<Base
+  title="Shadman Al Muksit — Freelance Data Analyst"
+  description="Data analysis, reporting dashboards, and AI-assisted workflows for small teams. Explore Shadman Al Muksit’s projects and discuss your own."
+>
+  <section class="hero wrap" aria-labelledby="intro-title">
+    <div class="hero-copy">
+      <p class="eyebrow hero-label">Freelance data analyst</p>
+      <h1 id="intro-title">
+        Make sense of
+        <br />
+        your data.
+        <br />
+        <em>Get your time back.</em>
+      </h1>
+      <p class="hero-deck">
+        I’m Shadman. I help small teams make sense of messy data, build clear reports, and find
+        everyday work worth automating.
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href={inquiryLink()}>
+          <Icon name="mail" /> Discuss a project
+        </a>
+        <a class="underlink" href="#work">
+          See my work
+        </a>
+      </div>
+    </div>
+    <figure class="portrait-figure">
+      <div class="portrait-mat">
+        <div class="print-grid" aria-hidden="true"></div>
+        <div class="print-ring ring-one" aria-hidden="true"></div>
+        <div class="print-ring ring-two" aria-hidden="true"></div>
+        <div class="photo-print">
+          <img
+            src="/profile/portrait.png"
+            alt="Shadman Al Muksit wearing glasses and a black suit."
+            width="717"
+            height="956"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      </div>
+      <figcaption>
+        <span class="photo-name">Shadman Al Muksit</span>
+        <span class="location">
+          <Icon name="pin" size={15} /> Chattogram, Bangladesh
+        </span>
+      </figcaption>
+    </figure>
+  </section>
+  <section id="services" class="wrap section services" aria-labelledby="services-heading">
+    <div class="section-lead">
+      <p class="eyebrow">Services</p>
+      <h2 id="services-heading">How I can help</h2>
+    </div>
+    <div class="services-grid">
+      {services.map((service) => (
+        <article>
+          <span class="service-icon">
+            <Icon name={service.icon} size={26} />
+          </span>
+          <h3>{service.title}</h3>
+          <p>{service.body}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+  <section id="work" class="work-band section" aria-labelledby="work-heading">
+    <div class="wrap">
+      <div class="section-lead">
+        <p class="eyebrow">Portfolio</p>
+        <h2 id="work-heading">Selected work</h2>
+      </div>
+      <div class="project-grid">
+        {studies.map((study, index) => (
+          <article class:list={['project', { featured: index === 0 }]}>
+            <a class="project-link" href={`/work/${study.id}/`}>
+              <div class={`project-art art-${study.id}`}>
+                <picture>
+                  {study.data.mobileImage && (
+                    <source media="(max-width: 640px)" srcset={study.data.mobileImage} />
+                  )}
+                  <img
+                    src={study.data.image}
+                    alt={study.data.imageAlt}
+                    loading="lazy"
+                    style={`view-transition-name: work-${study.id}`}
+                  />
+                </picture>
+              </div>
+              <div class="project-copy">
+                <p class="category">{study.data.category}</p>
+                <h3>{study.data.title}</h3>
+                <p class="project-question">{study.data.question}</p>
+                <span class="read-link">Read case study</span>
+              </div>
+            </a>
+            {study.id === 'productstat' && <ReturnExample />}
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section id="about" class="wrap section about" aria-labelledby="about-heading">
+    <div class="section-lead">
+      <p class="eyebrow">About me</p>
+      <h2 id="about-heading">
+        A little <em>about me.</em>
+      </h2>
+    </div>
+    <div class="about-copy">
+      <p>
+        I’m Shadman Al Muksit, a data analyst based in Chattogram, Bangladesh. I like questions that
+        start with an everyday discrepancy. An order was refunded yesterday. Which week should the
+        sales report change?
+      </p>
+      <p>
+        I start by asking what decision the report needs to support. Then I trace a few records by
+        hand, check the calculation, and document what the data can tell us.
+      </p>
+      <a class="underlink with-icon" href="/profile/shadman-al-muksit-cv.pdf" download>
+        <Icon name="download" size={17} />
+        Download my CV <small>(PDF)</small>
+      </a>
+    </div>
+  </section>
+  <Contact />
+</Base>

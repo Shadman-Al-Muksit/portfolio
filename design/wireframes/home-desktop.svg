@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="document" aria-labelledby="title" width="1440" height="1879" viewBox="0 0 1440 1879"><title id="title">Home · desktop wireframe</title><style>a:focus{outline:3px solid #545454;outline-offset:3px}</style><rect x="0" y="0" width="1440" height="1879" rx="0" fill="#fafaf8" stroke="none"/>
+<g id="navigation"><a href="home-desktop.svg" tabindex="0"><text x="112" y="45" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#30302f">Shadman Al Muksit</text></a><a href="home-desktop.svg#work" tabindex="0"><text x="1142" y="45" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">Work</text></a><a href="#contact" tabindex="0"><text x="1232" y="45" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">Contact</text></a><rect x="112" y="64" width="1216" height="1" rx="0" fill="#a6a7a2" stroke="none"/></g>
+<g id="introduction"><text x="112" y="150" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#30302f">Freelance data analyst</text>
+<text x="112" y="217" font-family="Arial, sans-serif" font-size="51" font-weight="700" fill="#30302f">Make sense of your data.</text><text x="112" y="276" font-family="Arial, sans-serif" font-size="51" font-weight="700" fill="#30302f">Spend less time on</text><text x="112" y="335" font-family="Arial, sans-serif" font-size="51" font-weight="700" fill="#30302f">repetitive work.</text>
+<g aria-label="Portrait"><rect x="870" y="130" width="458" height="400" rx="4" fill="#e5e5e2" stroke="#adaeaa"/><path d="M870,130l458,400M1328,130l-458,400" stroke="#c6c7c2"/><rect x="1057" y="315" width="84" height="26" rx="0" fill="#e5e5e2" stroke="none"/><text x="1071" y="333" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#30302f">Portrait</text></g>
+<text x="112" y="392" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#30302f">I clean data, build reports, and help teams automate</text><text x="112" y="422" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#30302f">repetitive work.</text>
+<a href="mailto:shadmanalmuksit@gmail.com?subject=Project%20inquiry&amp;body=Hi%20Shadman%2C%0A%0AProblem%3A%0A%0ACurrent%20process%3A%0A%0ADesired%20result%3A%0A%0AThanks%2C" tabindex="0" target="_top"><rect x="112" y="457" width="156" height="44" rx="4" fill="#333532" stroke="#41433f"/><text x="127" y="484" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Discuss a project</text></a><a href="#work" tabindex="0"><rect x="278" y="457" width="132" height="44" rx="4" fill="#fafaf8" stroke="#41433f"/><text x="293" y="484" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#30302f">See my work</text></a>
+</g>
+<g id="services"><rect x="112" y="565" width="1216" height="1" rx="0" fill="#a6a7a2" stroke="none"/>
+<text x="112" y="630" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#30302f">How I can help</text>
+<text x="112" y="684" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#30302f">Data cleaning and analysis</text><text x="112" y="709" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">A reliable dataset and plain-language findings.</text>
+<text x="520" y="684" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#30302f">Dashboards and reporting</text><text x="520" y="709" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">A report you can check and use again.</text>
+<text x="928" y="684" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#30302f">AI workflow automation</text><text x="928" y="709" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#30302f">An intake workflow with a human review step.</text>
+</g>
+<g id="work"><rect x="112" y="754" width="1216" height="1" rx="0" fill="#a6a7a2" stroke="none"/>
+<text x="112" y="819" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#30302f">Selected work</text>
+<a href="productstat-desktop.svg" tabindex="0"><g aria-label="ProductStat analytics dashboard"><rect x="112" y="857" width="640" height="275" rx="4" fill="#e5e5e2" stroke="#adaeaa"/><path d="M112,857l640,275M752,857l-640,275" stroke="#c6c7c2"/><rect x="298" y="979.5" width="268" height="26" rx="0" fill="#e5e5e2" stroke="none"/><text x="323.5" y="997.5" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#30302f">ProductStat analytics dashboard</text></g></a>
+<text x="808" y="927" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#30302f">ProductStat Commerce</text><text x="808" y="959" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#30302f">What happens to a sale after an item</text><text x="808" y="990" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#30302f">is returned?</text><a href="productstat-desktop.svg" tabindex="0"><rect x="808" y="1031" width="158" height="44" rx="4" fill="#fafaf8" stroke="#41433f"/><text x="823" y="1058" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#30302f">Read case study</text></a>
+<g aria-label="National and district dashboard"><rect x="112" y="1179" width="588" height="159" rx="4" fill="#e5e5e2" stroke="#adaeaa"/><path d="M112,1179l588,159M700,1179l-588,159" stroke="#c6c7c2"/><rect x="272" y="1243.5" width="268" height="26" rx="0" fill="#e5e5e2" stroke="none"/><text x="297.5" y="1261.5" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#30302f">National and district dashboard</text></g><text x="112" y="1378" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#30302f">EpiScope</text>
+<g aria-label="Missing-data chart"><rect x="732" y="1179" width="588" height="159" rx="4" fill="#e5e5e2" stroke="#adaeaa"/><path d="M732,1179l588,159M1320,1179l-588,159" stroke="#c6c7c2"/><rect x="944" y="1243.5" width="164" height="26" rx="0" fill="#e5e5e2" stroke="none"/><text x="963" y="1261.5" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#30302f">Missing-data chart</text></g><text x="732" y="1378" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#30302f">Salmonella data preparation</text>
+</g>
+<g id="about"><rect x="112" y="1426" width="1216" height="1" rx="0" fill="#a6a7a2" stroke="none"/>
+<text x="112" y="1494" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#30302f">About Shadman</text><text x="112" y="1531" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#30302f">Based in Chattogram. I start with the question behind the report,</text><text x="112" y="1560" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#30302f">then work backward to the source data.</text>
+</g>
+<g id="contact"><rect x="112" y="1625" width="1216" height="1" rx="0" fill="#a6a7a2" stroke="none"/>
+<text x="112" y="1697" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#30302f">Discuss a project</text><text x="112" y="1742" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#30302f">shadmanalmuksit@gmail.com</text>
+<a href="mailto:shadmanalmuksit@gmail.com?subject=Project%20inquiry&amp;body=Hi%20Shadman%2C%0A%0AProblem%3A%0A%0ACurrent%20process%3A%0A%0ADesired%20result%3A%0A%0AThanks%2C" tabindex="0" target="_top"><rect x="112" y="1774" width="156" height="44" rx="4" fill="#333532" stroke="#41433f"/><text x="127" y="1801" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Discuss a project</text></a>
+</g>
+<script><![CDATA[
+  function scrollToSection(id) {
+    const target = document.getElementById(id);
+    if (target) window.scrollTo(0, window.scrollY + target.getBoundingClientRect().top);
+  }
+  document.addEventListener('click', function (event) {
+    const anchor = event.target.closest('a');
+    const href = anchor && anchor.getAttribute('href');
+    if (href && href.startsWith('#')) {
+      event.preventDefault();
+      window.location.hash = href;
+      requestAnimationFrame(function () { scrollToSection(href.slice(1)); });
+    }
+  });
+  window.addEventListener('load', function () {
+    if (window.location.hash) requestAnimationFrame(function () { scrollToSection(window.location.hash.slice(1)); });
+  });
+]]></script>
+</svg>

@@ -1,0 +1,75 @@
+---
+const events = [
+  {
+    key: 'delivered',
+    label: 'Delivered',
+    retained: '270',
+    refunded: '0',
+    detail: 'Three delivered units at BDT 90 each bring retained merchandise to BDT 270.',
+  },
+  {
+    key: 'returned',
+    label: 'Return accepted',
+    retained: '180',
+    refunded: '0',
+    detail: 'On 10 February, the shop accepts one unit back. Retained merchandise falls by BDT 90.',
+  },
+  {
+    key: 'refunded',
+    label: 'Cash refunded',
+    retained: '180',
+    refunded: '90',
+    detail: 'On 11 February, the cash refund clears. Retained merchandise remains at BDT 180.',
+  },
+];
+---
+
+<div class="return-example">
+  <div class="example-intro">
+    <p class="category">Synthetic transaction</p>
+    <h4>Follow a BDT 90 return.</h4>
+    <p>Choose an event to see what changes in the report.</p>
+  </div>
+  <fieldset class="event-switcher">
+    <legend class="visually-hidden">Choose an event in the sale</legend>
+    <div class="event-options">
+      {events.map((event, index) => (
+        <label>
+          <input type="radio" name="sale-event" value={event.key} checked={index === 0} />
+          <span>{event.label}</span>
+        </label>
+      ))}
+    </div>
+    <div class="event-panels">
+      {events.map((event) => (
+        <div class={'event-panel panel-' + event.key}>
+          <dl>
+            <div>
+              <dt>Retained merchandise</dt>
+              <dd>
+                BDT <strong>{event.retained}</strong>
+              </dd>
+            </div>
+            <div>
+              <dt>Cash refunded</dt>
+              <dd>
+                BDT <strong>{event.refunded}</strong>
+              </dd>
+            </div>
+          </dl>
+          <p>{event.detail}</p>
+        </div>
+      ))}
+    </div>
+  </fieldset>
+  <span class="visually-hidden" aria-live="polite" data-event-update></span>
+</div>
+<script>
+  const example = document.querySelector('.return-example');
+  example?.addEventListener('change', (event) => {
+    if (!(event.target instanceof HTMLInputElement)) return;
+    const panel = example.querySelector('.panel-' + event.target.value);
+    const output = example.querySelector('[data-event-update]');
+    if (panel && output) output.textContent = panel.querySelector('p')?.textContent ?? '';
+  });
+</script>
