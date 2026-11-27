@@ -1,5 +1,7 @@
 # Portfolio design handoff
 
+Open the [interactive handoff](handoff.html) to try the control states and access the editable Figma screens and prototype flows. After installing the frontend dependencies, the handoff uses the same local font files as the site.
+
 Open [the clickable wireframe](wireframes/prototype.html) in a browser and choose 390 px or 1440 px. Follow **See my work**, open **ProductStat Commerce**, then choose **Discuss a project**. Each of the four SVG wireframes in the same folder can also be imported into Figma.
 
 ## Typography, color, and spacing

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shadman Al Muksit · Portfolio design handoff</title>
+  <style>
+    @font-face { font-family: DM Sans; font-style: normal; font-weight: 100 1000; src: url('../node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2'); }
+    @font-face { font-family: DM Serif Text; font-style: normal; font-weight: 400; src: url('../node_modules/@fontsource/dm-serif-text/files/dm-serif-text-latin-400-normal.woff2'); }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #24251f; background: #faf7f1; font: 16px/1.58 "DM Sans", Arial, sans-serif; }
+    main { width: min(65rem, calc(100% - 40px)); margin: 48px auto 80px; }
+    h1, h2 { font-family: "DM Serif Text", Georgia, serif; font-weight: 400; letter-spacing: -.04em; line-height: 1.1; }
+    h1 { font-size: clamp(2.8rem, 6vw, 5rem); margin: 0 0 20px; }
+    h2 { font-size: 2rem; margin: 0 0 16px; }
+    section { padding-block: 32px; border-bottom: 1px solid #d6d1c5; }
+    p { max-width: 64ch; margin: 8px 0 16px; }
+    nav, .row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px 32px; }
+    a { color: inherit; font-weight: 650; text-underline-offset: 4px; }
+    a:hover, a:focus-visible { color: #a33b20; text-decoration-thickness: 2px; }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #206095; outline-offset: 5px; }
+    figure { margin: 0; }
+    figcaption { margin: 8px 0; font-size: .88rem; color: #56584e; }
+    .chip { width: 100px; height: 38px; border: 1px solid #bcb7aa; border-radius: 2px; }
+    .action { min-height: 48px; display: inline-flex; align-items: center; padding: 10px 20px; border: 0; border-radius: 3px; background: #a33b20; color: #fff; font: 650 .96rem "DM Sans", Arial, sans-serif; text-decoration: none; }
+    .action:hover, .action:focus-visible, .hover, .focus { background: #802d17; color: white; }
+    .focus { outline: 3px solid #206095; outline-offset: 5px; }
+    .example { display: block; width: min(540px, 100%); padding: 20px; background: #efede5; }
+    .example legend { font-weight: 650; }
+    .example fieldset { padding: 0; margin: 0; border: 0; }
+    .choices { display: flex; gap: 8px 16px; flex-wrap: wrap; margin-block: 12px; }
+    .choices label { cursor: pointer; }
+    .readout { font-size: 1.15rem; color: #26352e; font-weight: 650; }
+    .copy { background: #26352e; color: #faf7f1; padding: 16px 20px; margin-top: 18px; width: fit-content; }
+    .copy button { display: inline-block; font: inherit; font-size: .9rem; color: inherit; background: transparent; border: 1px solid #95a49b; border-radius: 3px; margin-left: 8px; padding: 5px 10px; cursor: pointer; }
+    .copy button:focus-visible { outline-color: #ffd3a5; }
+    [role=status] { display: block; min-height: 1.5em; color: #f3caa8; margin-top: 4px; font-size: .9rem; }
+  </style>
+</head>
+<body><main>
+  <h1>Portfolio design handoff</h1>
+  <nav aria-label="Design files">
+    <a href="https://www.figma.com/design/3t47IAsRN2Ct4kwArpIRFH/Portfolio?node-id=3-43">Editable designs</a>
+    <a href="https://www.figma.com/proto/3t47IAsRN2Ct4kwArpIRFH/Portfolio?node-id=5-689&amp;starting-point-node-id=5%3A689">Mobile prototype</a>
+    <a href="https://www.figma.com/proto/3t47IAsRN2Ct4kwArpIRFH/Portfolio?node-id=5-961&amp;starting-point-node-id=5%3A961">Desktop prototype</a>
+    <a href="wireframes/prototype.html">Offline wireframes</a>
+  </nav>
+  <section>
+    <h2>Type, color and spacing</h2>
+    <p>DM Serif Text sets the headlines. The italic face accents the final phrase. DM Sans carries the navigation, project findings, and interface labels.</p>
+    <div class="row">
+      <figure><div class="chip" style="background:#faf7f1"></div><figcaption>Ivory · #FAF7F1</figcaption></figure>
+      <figure><div class="chip" style="background:#24251f"></div><figcaption>Ink · #24251F</figcaption></figure>
+      <figure><div class="chip" style="background:#a33b20"></div><figcaption>Clay · #A33B20</figcaption></figure>
+      <figure><div class="chip" style="background:#26352e"></div><figcaption>Forest · #26352E</figcaption></figure>
+    </div>
+    <p>The 390 px layout uses 20 px gutters and stacks the inquiry actions above the portrait. The 1440 px layout uses a 1216 px content area and a two-column introduction.</p>
+  </section>
+  <section>
+    <h2>Contact and navigation states</h2>
+    <div class="row" aria-label="Visual button states">
+      <figure><span class="action">Discuss a project</span><figcaption>Default · 48 px minimum height</figcaption></figure>
+      <figure><span class="action hover">Discuss a project</span><figcaption>Hover · darker fill</figcaption></figure>
+      <figure><span class="action focus">Discuss a project</span><figcaption>Keyboard focus · 3 px outline</figcaption></figure>
+    </div>
+    <p>Text links keep their underline. Hovering or focusing a case-study link emphasizes its label. Touch opens the same case with a single tap.</p>
+    <div class="copy"><span id="email">shadmanalmuksit@gmail.com</span><button type="button" id="copy">Copy email</button><span id="status" role="status"></span></div>
+  </section>
+  <section>
+    <h2>ProductStat’s worked example</h2>
+    <p>These synthetic amounts give a visitor a reason to open the full case study. The controls work with touch and keyboard arrow keys.</p>
+    <div class="example"><fieldset><legend>Choose an event</legend>
+      <div class="choices">
+        <label><input type="radio" name="event" value="0" checked> Delivered</label>
+        <label><input type="radio" name="event" value="1"> Return accepted</label>
+        <label><input type="radio" name="event" value="2"> Cash refunded</label>
+      </div></fieldset>
+      <output class="readout" aria-live="polite">Retained merchandise BDT 270 · Cash refunded BDT 0</output>
+    </div>
+  </section>
+  <section>
+    <h2>Motion</h2>
+    <p>The headline, introduction, and portrait enter in sequence. Selecting a project can carry its image into the case study over 360 ms. With reduced motion, the reading order and destinations stay the same and the final view appears immediately.</p>
+  </section>
+</main>
+<script>
+  document.querySelectorAll('input[name=event]').forEach(input => input.addEventListener('change', () => {
+    const [retained, refund] = [[270, 0], [180, 0], [180, 90]][Number(input.value)];
+    document.querySelector('output').textContent = 'Retained merchandise BDT ' + retained + ' · Cash refunded BDT ' + refund;
+  }));
+  document.getElementById('copy').addEventListener('click', async () => {
+    const email = document.getElementById('email');
+    const status = document.getElementById('status');
+    try {
+      await navigator.clipboard.writeText(email.textContent);
+      status.textContent = 'Email address copied.';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(email);
+      const selection = getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Select and copy the email address above.';
+    }
+  });
+</script></body></html>
